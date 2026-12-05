@@ -17,6 +17,16 @@
 
 <br>
 
+### <code>Yashraj00700@github ~ $ cat about.md</code>
+
+**Raj Bhadane** · developer and founder, Nashik, India
+
+CTO at **Indigen Services** (AI & SaaS development, since 2021) · Co-founder of **[Prospecx.in](https://prospecx.in)** · Maker of **[Commitment](https://commitment.live)**, promises two people both agree on ([Google Play](https://play.google.com/store/apps/details?id=app.commitment.android)) · Built **TradeGuard AI**, a trade-document forensic auditor on Gemini
+
+[commitment.live/raj-bhadane](https://commitment.live/raj-bhadane)
+
+<br>
+
 ### <code>Yashraj00700@github ~ $ cat contact.txt</code>
 
 [linkedin.com/in/raj-bhadane-45a319399](https://www.linkedin.com/in/raj-bhadane-45a319399/) &nbsp;·&nbsp; [instagram.com/raj_bhadane9](https://instagram.com/raj_bhadane9) &nbsp;·&nbsp; [rajbhadane666@gmail.com](mailto:rajbhadane666@gmail.com)
