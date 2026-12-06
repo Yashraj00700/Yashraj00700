@@ -25,7 +25,7 @@
 | [DocsGuard / Pramaan](https://github.com/Yashraj00700/pramaan) | Document authenticity checks: deterministic forensics (ELA, QR, identifier checksums, metadata) plus Claude reasoning. Limitations are documented in the README. | **Prototype** ([demo](https://pramaan-lake.vercel.app)) | Built it (Indigen Services) |
 | [LeadGen Pro](https://github.com/Yashraj00700/leadgen-pro) | AI lead finder, CRM and outreach dashboard. React, Express/TypeScript API, Supabase. | **Prototype** ([demo](https://leadgen.indigenservices.in)) | Lead developer (Indigen Services) |
 
-Through Indigen Services I have also built and delivered client projects, including the Shabari Naturals app and website, an FPO portal, loan portals, Mart TDC, Maha Shabari and Eklavya. That code belongs to the clients and is not public.
+Through Indigen Services I have also built and delivered client projects, including the Shabari Naturals app and website, the [MahaTDC website](https://mahatdc.in/), the [Maha Shabari website](https://mahashabari.in/), the [Shabari loan portal](https://loan.mahashabari.in/), the [Eklavya Kushal skills portal](https://eklavyakushal.in/) and an FPO portal. That code belongs to the clients and is not public.
 
 ## Open source
 - [indian-gov-ui-skills](https://github.com/Yashraj00700/indian-gov-ui-skills): agent skills for accessible Indian government websites (UX4G, DBIM, GIGW, WCAG), checked in CI.
