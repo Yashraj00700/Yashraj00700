@@ -1,34 +1,43 @@
-<div align="center">
+# Raj Bhadane
 
-### <code>Yashraj00700@github ~ $ ./contributions.sh</code>
+**Young founder and technologist from Nashik, India. I build AI and SaaS products, web apps and mobile apps across many stacks, and ship them end to end.**
 
-<img src="./contrib-heatmap.svg" width="904" alt="contribution heatmap" />
-
-<br><br>
-
-### <code>Yashraj00700@github ~ $ whoami</code>
+> `Yashraj00700` is my GitHub handle. Same person: Raj Bhadane.
 
 <table>
 <tr>
-<td valign="top"><img src="./avi-ascii.svg" width="414" alt="ascii portrait" /></td>
-<td valign="top"><img src="./info-card.svg" width="490" alt="info card" /></td>
+<td valign="top"><img src="./avi-ascii.svg" width="414" alt="ASCII portrait of Raj Bhadane" /></td>
+<td valign="top"><img src="./info-card.svg" width="490" alt="Info card: Raj Bhadane, CTO at Indigen Services, co-founder of Prospecx" /></td>
 </tr>
 </table>
 
-<br>
+## Now
+- **CTO, [Indigen Services](https://indigenservices.com)** (AI & SaaS development studio), since Nov 2021. AI SaaS platforms, web apps, API integrations, automation tools.
+- **Co-founder, [Prospecx](https://prospecx.in)** (with Yash Bhadane), since Jan 2026. I lead development.
+- **Maker of [Commitment: Shared Promises](https://commitment.live)**: a free app where two people keep one shared record of the promises they make to each other. One marks, the other confirms.
 
-### <code>Yashraj00700@github ~ $ cat about.md</code>
+## Flagship work
 
-**Raj Bhadane** · developer and founder, Nashik, India
+| Project | What it is | Status | My role |
+|---|---|---|---|
+| [Commitment](https://commitment.live) | Two-person shared record: one person marks, the other confirms. Expo, React Native, TypeScript, Supabase/Postgres. [How the two-signature record works](https://dev.to/rajbhadane/modeling-a-two-signature-record-in-postgres-one-person-marks-the-other-confirms-n74) | **Live** on [Google Play](https://play.google.com/store/apps/details?id=app.commitment.android) (Dec 2026), free. Source is private. | Maker |
+| [Prospecx](https://prospecx.in) · [prospecx-mcp](https://github.com/indigenservices/prospecx-mcp) | Finds LinkedIn posts where companies say they need someone like you, then gives you a verified contact and a first message. The MCP server lets you run the pipeline from Claude, Cursor or any MCP client. | **Live** product; MCP connector is open source (MIT) | Co-founder, lead developer |
+| [DocsGuard / Pramaan](https://github.com/Yashraj00700/pramaan) | Document authenticity checks: deterministic forensics (ELA, QR, identifier checksums, metadata) plus Claude reasoning. Limitations are documented in the README. | **Prototype** ([demo](https://pramaan-lake.vercel.app)) | Built it (Indigen Services) |
+| [LeadGen Pro](https://github.com/Yashraj00700/leadgen-pro) | AI lead finder, CRM and outreach dashboard. React, Express/TypeScript API, Supabase. | **Prototype** ([demo](https://leadgen.indigenservices.in)) | Lead developer (Indigen Services) |
 
-CTO at **Indigen Services** (AI & SaaS development, since 2021) · Co-founder of **[Prospecx.in](https://prospecx.in)** · Maker of **[Commitment](https://commitment.live)**, promises two people both agree on ([Google Play](https://play.google.com/store/apps/details?id=app.commitment.android)) · Built **TradeGuard AI**, a trade-document forensic auditor on Gemini
+Through Indigen Services I have also built and delivered client projects, including the Shabari Naturals app and website, an FPO portal, loan portals, Mart TDC, Maha Shabari and Eklavya. That code belongs to the clients and is not public.
 
-[commitment.live/raj-bhadane](https://commitment.live/raj-bhadane)
+## Open source
+- [indian-gov-ui-skills](https://github.com/Yashraj00700/indian-gov-ui-skills): agent skills for accessible Indian government websites (UX4G, DBIM, GIGW, WCAG), checked in CI.
+- [lekhak](https://github.com/Yashraj00700/lekhak): offline-first Marathi book-writing PWA, built for an author preserving Adivasi stories.
+- [claude-skills](https://github.com/Yashraj00700/claude-skills): my evidence-first Claude agent skills.
+- [profile-svg-kit](https://github.com/Yashraj00700/profile-svg-kit): the self-hosted SVGs on this page.
 
-<br>
+## Elsewhere
+[commitment.live/raj-bhadane](https://commitment.live/raj-bhadane) · [LinkedIn](https://www.linkedin.com/in/raj-bhadane) · [dev.to/rajbhadane](https://dev.to/rajbhadane) · [Instagram](https://www.instagram.com/raj_bhadane9)
 
-### <code>Yashraj00700@github ~ $ cat contact.txt</code>
+## Contributions
 
-[linkedin.com/in/raj-bhadane-45a319399](https://www.linkedin.com/in/raj-bhadane-45a319399/) &nbsp;·&nbsp; [instagram.com/raj_bhadane9](https://instagram.com/raj_bhadane9) &nbsp;·&nbsp; [rajbhadane666@gmail.com](mailto:rajbhadane666@gmail.com)
+<img src="./contrib-heatmap.svg" width="904" alt="contribution heatmap" />
 
-</div>
+<sub>The heatmap is refreshed daily by a GitHub Action that commits as `github-actions[bot]`, so those refresh commits do not count as my activity.</sub>

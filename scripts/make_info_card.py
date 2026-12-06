@@ -22,12 +22,12 @@ FG = "#c9d1d9"
 LINES = [
     ("prompt", f"{USERNAME}@github", None),
     ("rule", "-" * (len(f"{USERNAME}@github")), None),
-    ("kv", "role", "AI Developer / Automation Builder"),
+    ("kv", "role", "CTO, Indigen Services / Co-founder, Prospecx"),
     ("kv", "focus", "AI SaaS, Computer Vision, Full-Stack"),
     ("kv", "languages", "Python, TypeScript, JavaScript"),
     ("kv", "stack", "React, Next.js, Node.js, Express, Tailwind"),
     ("kv", "philosophy", "build fast, break limits"),
-    ("kv", "contact", "linkedin.com/in/raj-bhadane-45a319399"),
+    ("kv", "contact", "linkedin.com/in/raj-bhadane"),
     ("prompt", f"{USERNAME}@github ~ $ _", None),
 ]
 
